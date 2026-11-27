@@ -1,6 +1,6 @@
 # Zeitkontierung
 
-Arbeitszeiten pro Projekt auf dem iPhone erfassen – als installierbare Web-App (PWA).
+Arbeitszeiten pro Projekt auf iPhone oder Android erfassen – als installierbare Web-App (PWA).
 Alle Daten bleiben ausschließlich auf dem Gerät; es gibt keinen Server und kein Konto.
 
 ## Funktionen
@@ -13,9 +13,9 @@ Alle Daten bleiben ausschließlich auf dem Gerät; es gibt keinen Server und kei
 | **Einstellungen** | Projekte anlegen, umbenennen, einfärben, archivieren. Name für den PDF-Kopf. Datensicherung als Datei erstellen und wieder einspielen.                                                               |
 
 Mehrere Personen können die App gleichzeitig nutzen: Jede Person öffnet sie auf ihrem
-eigenen iPhone, und die Daten bleiben getrennt auf dem jeweiligen Gerät.
+eigenen Gerät, und die Daten bleiben getrennt auf dem jeweiligen Gerät.
 
-Weitere Eigenschaften: funktioniert offline, folgt dem Hell-/Dunkelmodus des iPhones,
+Weitere Eigenschaften: funktioniert offline, folgt dem Hell-/Dunkelmodus des Geräts,
 weist auf vermutlich vergessene Timer (> 10 Std.) und fällige Sicherungen hin.
 
 ## Schnellstart für Entwickler
@@ -41,7 +41,7 @@ Alle Befehle:
 | `npm run format`  | Code einheitlich formatieren (Prettier)                   |
 | `npm run check`   | Alles prüfen: Typen, Regeln, Formatierung, Tests          |
 
-Zum Testen auf dem iPhone im selben WLAN: `npm run dev -- --host` und die angezeigte
+Zum Testen auf dem Handy im selben WLAN: `npm run dev -- --host` und die angezeigte
 Netzwerk-Adresse in Safari öffnen.
 
 ## Technik
@@ -75,7 +75,7 @@ src/
 └── test/         Test-Setup und Testdaten
 docs/
 ├── ARCHITEKTUR.md       Aufbau, Datenmodell, Regeln, Erweiterungen
-└── VEROEFFENTLICHEN.md  GitHub Pages einrichten, App auf dem iPhone installieren
+└── VEROEFFENTLICHEN.md  GitHub Pages einrichten, App auf iPhone/Android installieren
 public/                  Icons und Favicon
 scripts/
 └── generate-icons.py    Erzeugt die App-Icons neu (Python + Pillow)
@@ -97,13 +97,13 @@ Tests liegen jeweils neben der getesteten Datei (`*.test.ts` / `*.test.tsx`).
 
 Mehr dazu in [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md).
 
-## Veröffentlichen und auf dem iPhone installieren
+## Veröffentlichen und auf iPhone oder Android installieren
 
 Schritt-für-Schritt-Anleitung: [docs/VEROEFFENTLICHEN.md](docs/VEROEFFENTLICHEN.md).
 
 ## Wichtig: Datensicherung
 
-Die Daten liegen nur auf dem iPhone. Geht das Gerät verloren oder wird die App gelöscht,
+Die Daten liegen nur auf dem jeweiligen Gerät. Geht das Gerät verloren oder wird die App gelöscht,
 sind sie ohne Sicherung weg. Deshalb regelmäßig unter **Einstellungen → Sicherung erstellen**
-eine Datei z. B. in iCloud Drive ablegen. Über **Sicherung einspielen** lassen sich die
-Daten auf demselben oder einem neuen iPhone wiederherstellen.
+eine Datei z. B. in iCloud Drive oder Google Drive ablegen. Über **Sicherung einspielen** lassen sich die
+Daten auf demselben oder einem neuen Gerät wiederherstellen.

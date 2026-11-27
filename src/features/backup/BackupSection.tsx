@@ -1,7 +1,7 @@
 /**
  * Datensicherung in den Einstellungen: Sicherung als Datei erstellen und wieder einspielen.
  *
- * Da alle Daten nur auf dem iPhone liegen, ist das der einzige Weg, sie auf ein
+ * Da alle Daten nur auf dem Gerät liegen, ist das der einzige Weg, sie auf ein
  * neues Gerät mitzunehmen oder nach einem Verlust wiederherzustellen.
  */
 import { useRef, useState, type ChangeEvent } from 'react';
@@ -96,7 +96,7 @@ export function BackupSection() {
   return (
     <List
       title="Datensicherung"
-      footer="Deine Daten liegen nur auf diesem iPhone. Sichere sie regelmäßig, z. B. über „In Dateien sichern“ in iCloud Drive."
+      footer="Deine Daten liegen nur auf diesem Gerät. Sichere sie regelmäßig, z. B. in iCloud Drive oder Google Drive."
     >
       <li className={styles.content}>
         <p className={styles.lastBackup}>

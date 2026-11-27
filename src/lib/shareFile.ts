@@ -1,7 +1,7 @@
 /**
  * Gibt eine erzeugte Datei (PDF, Sicherung) an den Nutzer weiter.
  *
- * Auf dem iPhone öffnet sich das Teilen-Menü („In Dateien sichern“, Mail, AirDrop …).
+ * Auf iPhone und Android öffnet sich das Teilen-Menü (Dateien, Google Drive, Mail …).
  * Wo das nicht geht (z. B. Desktop-Browser), wird die Datei heruntergeladen.
  *
  * Wichtig: Muss direkt aus einem Tipp-Ereignis aufgerufen werden, ohne vorher

@@ -28,7 +28,7 @@ export function AboutSection() {
   return (
     <List
       title="Info"
-      footer="Tipp: Füge die App in Safari über „Teilen → Zum Home-Bildschirm“ hinzu. Nur so bleiben die Daten auf dem iPhone dauerhaft gespeichert."
+      footer="Tipp: Füge die App zum Startbildschirm hinzu – auf dem iPhone in Safari über „Teilen → Zum Home-Bildschirm“, auf Android in Chrome über „⋮ → Zum Startbildschirm hinzufügen“. So bleiben die Daten dauerhaft auf dem Gerät gespeichert."
     >
       <ListRow title="Version" trailing={APP_VERSION} />
       <ListRow title="Speicherung" trailing={persistence ? PERSISTENCE_LABELS[persistence] : '…'} />

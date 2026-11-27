@@ -3,7 +3,9 @@
  *
  * Ohne diese Zusage darf ein Browser gespeicherte Daten bei Speichermangel
  * oder längerer Nichtnutzung löschen. Auf dem iPhone ist eine zum
- * Home-Bildschirm hinzugefügte App davon ohnehin ausgenommen.
+ * Home-Bildschirm hinzugefügte App davon ohnehin ausgenommen. Chrome auf Android
+ * gewährt die Zusage automatisch, sobald die App auf dem Startbildschirm liegt
+ * oder regelmäßig genutzt wird – deshalb fragt die App bei jedem Start erneut.
  */
 export type PersistenceStatus = 'persisted' | 'not-persisted' | 'unsupported';
 
